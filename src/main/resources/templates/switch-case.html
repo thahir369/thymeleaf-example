@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Switch Case</title>
+</head>
+<body>
+    <h1>Switch Case Demo</h1>
+    <h2>User Details</h2>
+        <p>Name: <strong th:text="${user.name}"></strong></p>
+        <div th:switch="${user.role}">
+
+            <p th:case="'admin'">user is a admin</p>
+            <p th:case="'user'">user is a normal user</p>
+            <p th:case="*">user is a something other</p>
+
+        </div>
+
+</body>
+</html>
